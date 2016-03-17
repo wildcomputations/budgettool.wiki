@@ -2,4 +2,4 @@
 Budget Tool is intended to model future cash flow.
 
 # Development
-Before development we prototyped possible inputs and outputs.
+Before development we created [Prototypes] for possible inputs and outputs.
