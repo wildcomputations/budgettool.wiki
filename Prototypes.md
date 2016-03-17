@@ -1,7 +1,7 @@
-Input model file
+[[Input Model File]]
 
 Outputs
-* Graph
-* Savings delta
-* Reminders
-* Text Log
+* [[Available Funds Graph]]
+* [[Savings Delta Report]]
+* [[Reminders Report]]
+* [[Text Log]]
