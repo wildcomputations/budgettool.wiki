@@ -5,6 +5,8 @@ Templates for transactions
 
 Starting balance and date - this is used as the default and is mostly available for computing the accuracy of past models.
 
+Minimum acceptable balance
+
 # Template entries 
 Date formats
 * Every n weeks with start date
