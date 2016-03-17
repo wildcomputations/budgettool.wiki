@@ -1,7 +1,9 @@
 # Input file contains model
 Duration for plan
+
 Templates for transactions 
-Balance and date
+
+Starting balance and date - this is used as the default and is mostly available for computing the accuracy of past models.
 
 # Template entries 
 Date formats
@@ -10,16 +12,21 @@ Date formats
 * Day of the month
 * Last of the month
 * Specific date
+
 Name/description
+
 Amount
 * Fixed amount
 * Function of date
+
 Tags
 * Reminder
+
 Priority/category
 * Income
 * Bills
 * Goals
+
 Optional next date & amount (or separate entry)
 
 # Command line override
